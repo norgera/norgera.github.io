@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f9">
+    <meta name="color-scheme" content="light">
+    <meta name="description" content="{{ page.description | escape }}">
+    <title>{{ page.title }}</title>
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="icon" type="image/png" href="{{ '/assets/images/issue-table/logo-144.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/issuetable.css' | relative_url }}">
+  </head>
+  <body class="ist ist--{{ page.page_kind | default: 'page' }}">
+    <header class="ist-header">
+      <div class="ist-container ist-header-inner">
+        <a class="ist-brand" href="{{ '/issue-table/' | relative_url }}">
+          <img src="{{ '/assets/images/issue-table/logo-144.png' | relative_url }}" width="32" height="32" alt="">
+          <span>Issue Table</span>
+        </a>
+        <nav aria-label="Issue Table navigation">
+          <a href="{{ '/issue-table/support/' | relative_url }}"{% if page.url == '/issue-table/support/' %} aria-current="page"{% endif %}>Support</a>
+          <a href="{{ '/issue-table/security/' | relative_url }}"{% if page.url == '/issue-table/security/' %} aria-current="page"{% endif %}>Security</a>
+          <a href="{{ '/issue-table/privacy/' | relative_url }}"{% if page.url == '/issue-table/privacy/' %} aria-current="page"{% endif %}>Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="ist-container">
+      {{ content }}
+    </main>
+
+    <footer class="ist-footer">
+      <div class="ist-container ist-footer-inner">
+        <span>Issue Table for Jira Cloud, by Nathan Orgera</span>
+        <nav aria-label="Legal navigation">
+          <a href="{{ '/issue-table/support/' | relative_url }}">Support</a>
+          <a href="{{ '/issue-table/privacy/' | relative_url }}">Privacy</a>
+          <a href="{{ '/issue-table/security/' | relative_url }}">Security</a>
+          <a href="{{ '/issue-table/terms/' | relative_url }}">Terms</a>
+          <a href="{{ '/' | relative_url }}">nate's site</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

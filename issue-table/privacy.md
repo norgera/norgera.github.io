@@ -1,0 +1,73 @@
+---
+layout: issuetable
+title: Issue Table Privacy Policy
+description: Privacy policy for Issue Table for Jira Cloud.
+permalink: /issue-table/privacy/
+page_kind: doc
+---
+
+# Issue Table Privacy Policy
+
+<p class="ist-effective">Effective December 18, 2026</p>
+
+**Provider:** Nathan Orgera ("I", "me")<br>
+**Contact:** [nathan.orgera@gmail.com](mailto:nathan.orgera@gmail.com)
+
+## 1. What this policy covers
+
+- **Scope:** the Issue Table app for Jira Cloud ("the App"), distributed through the Atlassian Marketplace.
+- **Hosting:** the App is built on Atlassian Forge and runs entirely on Atlassian's cloud infrastructure ("Runs on Atlassian").
+
+## 2. Data I collect
+
+**The App does not send me any data, and I do not collect, receive or store personal data through it.** I have no servers, databases or analytics of my own for the App, and the App sends no data outside Atlassian's cloud.
+
+## 3. Data the App accesses within your Atlassian site
+
+To show and edit tables, the App reads and updates Jira data through Atlassian's APIs. It always acts **as the person using it, with that person's own Jira permissions**. It accesses:
+
+- the fields of work items related to the work item being viewed (its children and linked work items), limited to the columns your project admin configures;
+- link types, fields, work types, workflow transitions and edit metadata;
+- assignable users (names and account IDs), only while someone picks an assignee;
+- the viewer's own permissions, to decide whether to show edit controls.
+
+This data is processed in the user's browser and in Atlassian's Forge runtime while the App is in use. The App does not keep it.
+
+## 4. Data the App stores
+
+- **What:** per-project display settings that a project admin saves:
+  - which tables appear;
+  - field and link-type identifiers;
+  - table titles;
+  - sort order;
+  - page size;
+  - the time of the last change.
+- **Where:** in Atlassian's Forge hosted storage, inside your Atlassian cloud environment. It is subject to Atlassian's data residency, encryption and retention controls.
+- **Access:** I have no access to it.
+- **Personal data:** none, unless an admin types it into a table title.
+
+## 5. Sharing
+
+I do not sell, share or transfer data to any third party. Atlassian processes data as the operator of the Forge platform, under its own [privacy policy](https://www.atlassian.com/legal/privacy-policy).
+
+## 6. Retention and deletion
+
+- **While installed:** settings stay until a project admin resets them or the App is uninstalled.
+- **After uninstall:** Atlassian soft-deletes the App's storage and then destroys it under its [retention policy](https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/).
+
+## 7. Support requests and this website
+
+- **Support requests:** if you email me, I use what you send, such as your name, email address, site URL and screenshots, only to answer you and to maintain the App. I don't share it, and I delete it on request.
+- **This website:** the Issue Table pages use no analytics or tracking scripts. The site is hosted by GitHub Pages, which may process basic request information, such as IP addresses, under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+## 8. Your rights
+
+Through the App, I hold no personal data about you. For data in your Atlassian account, contact your site administrator or Atlassian. To see or delete anything you sent me for support, email [nathan.orgera@gmail.com](mailto:nathan.orgera@gmail.com).
+
+## 9. Security
+
+See the [security policy](/issue-table/security/), which also explains how to report a vulnerability.
+
+## 10. Changes
+
+I will post any changes on this page and update the effective date. Material changes will also be announced in the App's Marketplace release notes.
