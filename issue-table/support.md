@@ -76,7 +76,15 @@ To see a roll-up, such as progress per fix version or sprint, set **When rows ar
 
 ### How do I reorder rows?
 
-In the project's Issue Table settings, set a table's **Default sort** to **Jira rank (drag to reorder)**. The table then follows the same order as Jira boards and backlogs, and people who can schedule work can drag rows to move them. The new order is saved in Jira, so boards and backlogs change too. Ranking needs Jira Software, and dragging is off while the table is grouped.
+In the project's Issue Table settings, set a table's **Default sort** to **Jira rank (drag to reorder)**. The table then follows the same order as Jira boards and backlogs, and people who can schedule work can drag rows to move them. The new order is saved in Jira, so boards and backlogs change too. You can also drag within a group, and on dashboard gadgets set to the same sort. With the keyboard, focus a row, press Space, move it with the arrow keys and press Space again. Ranking needs Jira Software.
+
+### How do I spot stuck work?
+
+Add the **Days in status** column: it counts the days since each work item last changed status (or since it was created, if it never has). **Age (days)** counts from creation, and **Child progress** shows how many of each row's own children are done. Totals show the average days rather than adding them up, and highlight rules work on all three, so you can, for example, colour anything over 14 days in status red.
+
+### Can I hide columns just for myself?
+
+Yes. Use **Columns** above a table to untick the ones you don't need. The choice is saved with your Jira account for that table and doesn't change what anyone else sees. A project admin can remove the button with **Let people hide columns for themselves** on the Look tab.
 
 ### Changing a status asks me for more fields.
 
