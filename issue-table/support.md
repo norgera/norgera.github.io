@@ -28,7 +28,7 @@ page_kind: doc
    - the default sort and the rows per page.
 
    You can also copy another project's settings, or go back to the site default. To add a query table, pick a starting point such as **Similar work items**, **Siblings** or **Open in the same release**, then adjust the query.
-5. **Add it to a dashboard (optional):** on any dashboard, choose **Add gadget → Issue Table**, then pick a JQL query, columns and totals. Everyone who views the dashboard sees only what they can browse, and can edit in place.
+5. **Add it to a dashboard (optional):** on a classic dashboard, choose **Add gadget → Issue Table**; on the new Jira dashboards, choose **Add widget → Issue Table**. Then pick a JQL query, columns and totals. When your site moves a classic dashboard to the new dashboards, Issue Table gadgets become widgets with the same settings. Everyone who views the dashboard sees only what they can browse, and can edit in place.
 
 ## FAQ
 
@@ -94,7 +94,7 @@ No. Issue Table runs entirely on Atlassian and stores only display settings. See
 | Inline edit | Status, assignee, priority, summary and most custom fields |
 | Bulk actions | Change status, assignee or priority; remove links |
 | Sums | Progress bar and totals for number and time columns |
-| Dashboard gadget | Issue Table gadget with any JQL query |
+| Dashboard gadget | Issue Table gadget or widget with any JQL query |
 
 Issue Table doesn't cover:
 
