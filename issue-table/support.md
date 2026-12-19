@@ -82,6 +82,12 @@ In the project's Issue Table settings, set a table's **Default sort** to **Jira 
 
 Add the **Days in status** column: it counts the days since each work item last changed status (or since it was created, if it never has). **Age (days)** counts from creation, and **Child progress** shows how many of each row's own children are done. Totals show the average days rather than adding them up, and highlight rules work on all three, so you can, for example, colour anything over 14 days in status red.
 
+### What do the quick filters do?
+
+The buttons after **Show only** narrow every table at once: **Assigned to me**, **Unassigned**, **Not started**, **Overdue**, **Due in 7 days** (not done, due today or within a week) and **Blocked** (has an unresolved "is blocked by" link). Choosing several shows work items that match all of them, together with the text filter and Hide done. Your choice is remembered for you. A project admin can hide them in the General settings.
+
+To see what is blocking each row, add the **Blocked by** column. It lists the unresolved work items linked with "is blocked by".
+
 ### Can I hide columns just for myself?
 
 Yes. Use **Columns** above a table to untick the ones you don't need. The choice is saved with your Jira account for that table and doesn't change what anyone else sees. A project admin can remove the button with **Let people hide columns for themselves** on the Look tab.
