@@ -68,6 +68,10 @@ Open the project's Issue Table settings, then a table's **Highlights** tab. Add 
 
 Use a table's **Look** tab to rename column headers and set widths; to show status as plain text, people without pictures, or dates as "In 3 days"; to cut long text to a few lines; to add a donut or bar chart; and to show or hide the count, Copy as CSV, View in search, quick add, the progress bar and totals. Under **General**, you can reorder tables, hide the filter bar, hide finished work when the panel opens, and choose semicolons or tabs for CSV. Dashboard gadgets have the same Look and Highlights tabs.
 
+### How do I group rows?
+
+Use **Group by** above a table to group its rows by status, priority, work type, a person, a list field, the relationship (in the linked work items table) or the parent. Each group shows its count and how much is done, and you can hide or show it. Your choice, and your Hide done setting, is remembered for you on every work item. Admins can set a default grouping, start groups collapsed, or hide the picker on the **Look** tab in the project's Issue Table settings. Work with several labels or people appears in each of their groups.
+
 ### Changing a status asks me for more fields.
 
 Some workflow steps need information, such as a Resolution when closing work. Issue Table shows the same fields Jira would ask for, plus an optional comment, and checks required ones before saving. If a step needs a field Issue Table can't fill in, it offers a link to finish in Jira. Which steps you see, and who may close work, is set by your Jira admin in the workflow.

@@ -47,6 +47,7 @@ This data is processed in the user's browser and in Atlassian's Forge runtime wh
 - **Access:** I have no access to it.
 - **Personal data:** none, unless an admin types it into a table title, a JQL query, a column header or a highlight rule.
 - **Dashboard gadgets:** a gadget's settings (title, JQL query, columns) are saved by Jira with the dashboard, not by the App.
+- **Your saved view:** when you group a table or turn Hide done on or off, the App remembers that choice in a small Jira user property on your own account (`issue-table-view`). It holds only column identifiers and a yes/no, never work item content or names. Jira keeps it with your account; it stays after the App is uninstalled, and you or an admin can delete it through Jira's REST API.
 
 ## 5. Sharing
 
