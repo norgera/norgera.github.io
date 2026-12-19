@@ -68,6 +68,14 @@ Open the project's Issue Table settings, then a table's **Highlights** tab. Add 
 
 Use a table's **Look** tab to rename column headers and set widths; to show status as plain text, people without pictures, or dates as "In 3 days"; to cut long text to a few lines; to add a donut or bar chart; and to show or hide the count, Copy as CSV, View in search, quick add, the progress bar and totals. Under **General**, you can reorder tables, hide the filter bar, hide finished work when the panel opens, and choose semicolons or tabs for CSV. Dashboard gadgets have the same Look and Highlights tabs.
 
+### Changing a status asks me for more fields.
+
+Some workflow steps need information, such as a Resolution when closing work. Issue Table shows the same fields Jira would ask for, plus an optional comment, and checks required ones before saving. If a step needs a field Issue Table can't fill in, it offers a link to finish in Jira. Which steps you see, and who may close work, is set by your Jira admin in the workflow.
+
+### How do I reopen work?
+
+Finished work shows a **Reopen** button next to its status. Select several rows to reopen them together. You can give a reason, which is added as a comment. Issue Table uses your workflow's own reopen step, or moves the work back to its first status. Add the **Times reopened** column to see how often work came back, or highlight it with a rule. Admins can hide the button in a table's **Look** tab.
+
 ### A custom field column is empty.
 
 Check that the field is on the work items' screens and that you can see it in Jira.

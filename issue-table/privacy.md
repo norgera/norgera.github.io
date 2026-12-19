@@ -28,6 +28,7 @@ To show and edit tables, the App reads and updates Jira data through Atlassian's
 
 - the fields of work items related to the work item being viewed (its children, their sub-tasks if enabled, its linked work items, and the results of any JQL queries an admin configures), limited to the columns your admin configures;
 - link types, fields, work types, workflow transitions and edit metadata;
+- status history, only to count how often work was reopened, when a table shows that;
 - users (names and account IDs), only while someone picks an assignee or fills in a user field;
 - project names and keys, only while an admin copies settings from another project;
 - the viewer's own permissions, to decide whether to show edit controls.
