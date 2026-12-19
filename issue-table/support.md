@@ -27,7 +27,8 @@ page_kind: doc
    - whether to show progress and totals;
    - the default sort and the rows per page.
 
-   You can also copy another project's settings, or go back to the site default.
+   You can also copy another project's settings, or go back to the site default. To add a query table, pick a starting point such as **Similar work items**, **Siblings** or **Open in the same release**, then adjust the query.
+5. **Add it to a dashboard (optional):** on any dashboard, choose **Add gadget → Issue Table**, then pick a JQL query, columns and totals. Everyone who views the dashboard sees only what they can browse, and can edit in place.
 
 ## FAQ
 
@@ -45,11 +46,19 @@ The table shows only the work items you're allowed to browse, up to 1,000 relate
 
 ### How do query tables work?
 
-A query table runs a JQL query as the person viewing the work item, and never lists the work item itself. Placeholders fill in values from the work item: `{key}`, `{project}`, `{parent}`, or any field with `{field:ID}`, for example `labels in {field:labels}`. If a field a query uses is empty on a work item, that table is empty there. **Check query** on the settings page tries the query on a real work item. Saved filters work too: `filter = 10001`.
+A query table runs a JQL query as the person viewing the work item, and never lists the work item itself. Placeholders fill in values from the work item: `{key}`, `{project}`, `{parent}`, or any field with `{field:ID}`, for example `labels in {field:labels}`, or the main words of a field with `{words:ID}`, for example `text ~ {words:summary}`. If a field a query uses is empty on a work item, that table is empty there. **Check query** on the settings page tries the query on a real work item. Saved filters work too: `filter = 10001`.
 
 ### How do I update several work items at once?
 
-Tick the rows, then choose **Change status**, **Assign**, **Change priority** or **Remove link** above the table. Up to 50 rows at a time; anything you can't change is skipped and listed.
+Tick the rows, then choose **Change status**, **Assign**, **Change priority**, **Edit field** or **Remove link** above the table. **Edit field** sets or clears any editable column, or adds labels without removing existing ones. Up to 50 rows at a time; anything you can't change is skipped and listed.
+
+### How do I get a table into a spreadsheet?
+
+Choose **Copy as CSV** next to the table's title, copy the text and paste it into your spreadsheet. It copies the rows as filtered and shown.
+
+### Why is a due date red?
+
+It's past, and the work item isn't done. The totals line also counts overdue work items.
 
 ### A custom field column is empty.
 
@@ -69,6 +78,7 @@ No. Issue Table runs entirely on Atlassian and stores only display settings. See
 | Inline edit | Status, assignee, priority, summary and most custom fields |
 | Bulk actions | Change status, assignee or priority; remove links |
 | Sums | Progress bar and totals for number and time columns |
+| Dashboard gadget | Issue Table gadget with any JQL query |
 
 Issue Table doesn't cover:
 

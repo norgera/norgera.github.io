@@ -16,7 +16,7 @@ page_kind: landing
 <section class="ist-feature" markdown="0">
   <div>
     <h2>Children, links and JQL in one panel</h2>
-    <p>Child work items, every link type and up to five JQL tables, each sortable, filterable and paged. Optional sub-tasks of children, a progress bar and totals for points, estimates and time.</p>
+    <p>Child work items, every link type and up to five JQL tables, each sortable, filterable and paged. Progress bars, totals for points and time, overdue dates in red, and CSV copy.</p>
   </div>
   <img src="{{ '/assets/images/issue-table/panel-overview.png' | relative_url }}" width="920" height="450" loading="lazy" alt="The Issue Table panel on a Jira work item, showing a table of child work items followed by Blocks and Is blocked by tables, each with key, type, summary, status, assignee and priority columns.">
 </section>
@@ -24,7 +24,7 @@ page_kind: landing
 <section class="ist-feature" markdown="0">
   <div>
     <h2>Edit and bulk-update in place</h2>
-    <p>Edit status, assignee, priority, summary and custom fields inline. Select rows to change status, assignee or priority together. Every change uses your own Jira permissions.</p>
+    <p>Edit status, assignee, priority, summary and custom fields inline, add children by typing a summary, and update many rows at once. Every change uses your own Jira permissions.</p>
   </div>
   <img src="{{ '/assets/images/issue-table/inline-status.png' | relative_url }}" width="920" height="450" loading="lazy" alt="A status cell in edit mode, offering the workflow transitions To Do, In Progress and Done.">
 </section>
