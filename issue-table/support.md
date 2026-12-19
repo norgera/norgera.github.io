@@ -92,6 +92,14 @@ To see what is blocking each row, add the **Blocked by** column. It lists the un
 
 Yes. Use **Columns** above a table to untick the ones you don't need. The choice is saved with your Jira account for that table and doesn't change what anyone else sees. A project admin can remove the button with **Let people hide columns for themselves** on the Look tab.
 
+### How do I move work into a sprint?
+
+Add the **Sprint** column to a table. It shows each work item's current sprint, with earlier sprints in the tooltip. Select the cell to pick an open or future sprint, or type to search for one; clear it to take the work item out of its sprint. To move several at once, select their rows, choose **Edit field** and pick **Sprint**. Sub-tasks always follow their parent's sprint in Jira, so they can't be moved on their own and are skipped in bulk changes. You need permission to schedule work, the same as on a board.
+
+### How do I see sub-tasks under their parent?
+
+When a table lists a work item and its parent together, such as the child table with **include sub-tasks** on, a query table or a dashboard gadget, each child appears indented under its parent. Use the arrow next to a parent to hide or show everything below it. While rows are nested, the order comes from the table's default sort and dragging is off; select **Nested** above the table to switch to a flat list where you can sort by any column and drag again. A project admin can turn nesting off for a table on the Look tab.
+
 ### Changing a status asks me for more fields.
 
 Some workflow steps need information, such as a Resolution when closing work. Issue Table shows the same fields Jira would ask for, plus an optional comment, and checks required ones before saving. If a step needs a field Issue Table can't fill in, it offers a link to finish in Jira. Which steps you see, and who may close work, is set by your Jira admin in the workflow.
