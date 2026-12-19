@@ -22,8 +22,8 @@ page_kind: doc
 ## How the App is built
 
 - **Hosting:** the App runs entirely on Atlassian Forge, with no external servers, egress or remote backends.
-- **Permissions:** every Jira read and write runs as the signed-in user, so the App can never do more than that user could in Jira. Saving project settings also requires project admin or Jira admin permission.
-- **Storage:** only per-project display settings, in Forge hosted storage, which Atlassian encrypts at rest and supports with data residency.
+- **Permissions:** every Jira read and write runs as the signed-in user, so the App can never do more than that user could in Jira. Saving project settings also requires project admin or Jira admin permission, and saving the site-wide default requires Jira admin permission.
+- **Storage:** only display settings (per project, and an optional site-wide default), in Forge hosted storage, which Atlassian encrypts at rest and supports with data residency.
 - **Credentials and secrets:** the App collects and stores no credentials, tokens or secrets.
 - **Logging:** the App does not log end-user data.
 - **Dependencies:** scanned before each release. Production dependencies have no known vulnerabilities at release.

@@ -8,7 +8,7 @@ page_kind: doc
 
 # Issue Table Privacy Policy
 
-<p class="ist-effective">Effective December 18, 2026</p>
+<p class="ist-effective">Effective December 19, 2026</p>
 
 **Provider:** Nathan Orgera ("I", "me")<br>
 **Contact:** [nathan.orgera@gmail.com](mailto:nathan.orgera@gmail.com)
@@ -26,25 +26,25 @@ page_kind: doc
 
 To show and edit tables, the App reads and updates Jira data through Atlassian's APIs. It always acts **as the person using it, with that person's own Jira permissions**. It accesses:
 
-- the fields of work items related to the work item being viewed (its children and linked work items), limited to the columns your project admin configures;
+- the fields of work items related to the work item being viewed (its children, their sub-tasks if enabled, its linked work items, and the results of any JQL queries an admin configures), limited to the columns your admin configures;
 - link types, fields, work types, workflow transitions and edit metadata;
-- assignable users (names and account IDs), only while someone picks an assignee;
+- users (names and account IDs), only while someone picks an assignee or fills in a user field;
+- project names and keys, only while an admin copies settings from another project;
 - the viewer's own permissions, to decide whether to show edit controls.
 
 This data is processed in the user's browser and in Atlassian's Forge runtime while the App is in use. The App does not keep it.
 
 ## 4. Data the App stores
 
-- **What:** per-project display settings that a project admin saves:
-  - which tables appear;
-  - field and link-type identifiers;
-  - table titles;
-  - sort order;
-  - page size;
+- **What:** display settings that an admin saves, per project and optionally as a site-wide default set by a Jira admin:
+  - which tables appear, and on which work types;
+  - field, link-type and work-type identifiers;
+  - table titles and JQL queries;
+  - sort order, page size and display options;
   - the time of the last change.
 - **Where:** in Atlassian's Forge hosted storage, inside your Atlassian cloud environment. It is subject to Atlassian's data residency, encryption and retention controls.
 - **Access:** I have no access to it.
-- **Personal data:** none, unless an admin types it into a table title.
+- **Personal data:** none, unless an admin types it into a table title or a JQL query.
 
 ## 5. Sharing
 
@@ -52,7 +52,7 @@ I do not sell, share or transfer data to any third party. Atlassian processes da
 
 ## 6. Retention and deletion
 
-- **While installed:** settings stay until a project admin resets them or the App is uninstalled.
+- **While installed:** settings stay until an admin resets them or the App is uninstalled.
 - **After uninstall:** Atlassian soft-deletes the App's storage and then destroys it under its [retention policy](https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/).
 
 ## 7. Support requests and this website

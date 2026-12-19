@@ -18,12 +18,16 @@ page_kind: doc
 
 1. **Install:** install Issue Table from the Atlassian Marketplace. You need to be a Jira admin.
 2. **Show the panel:** open any work item and select the **Issue Table** button under the summary to add the panel. To show it on every work item, a Jira admin can choose *Show for all work items* from the panel's ••• menu.
-3. **Configure (optional):** go to **Project settings → Issue Table** and choose:
-   - which tables appear: children, linked work items, or both;
+3. **Set a site default (optional):** a Jira admin can go to **Manage apps → Issue Table → Configure** to choose the tables and columns every project starts with.
+4. **Configure a project (optional):** go to **Project settings → Issue Table** and choose:
+   - which tables appear: children (optionally with their sub-tasks), linked work items, and up to 5 query tables;
    - one table per link type, or one combined table with a Relation column;
-   - which link types to include;
+   - which link types to include, and which work types each table shows on;
    - the columns: any system or custom field, up to 12;
+   - whether to show progress and totals;
    - the default sort and the rows per page.
+
+   You can also copy another project's settings, or go back to the site default.
 
 ## FAQ
 
@@ -39,25 +43,35 @@ The subscription isn't active. Viewing still works, but editing, creating and ch
 
 The table shows only the work items you're allowed to browse, up to 1,000 related work items.
 
+### How do query tables work?
+
+A query table runs a JQL query as the person viewing the work item, and never lists the work item itself. Placeholders fill in values from the work item: `{key}`, `{project}`, `{parent}`, or any field with `{field:ID}`, for example `labels in {field:labels}`. If a field a query uses is empty on a work item, that table is empty there. **Check query** on the settings page tries the query on a real work item. Saved filters work too: `filter = 10001`.
+
+### How do I update several work items at once?
+
+Tick the rows, then choose **Change status**, **Assign**, **Change priority** or **Remove link** above the table. Up to 50 rows at a time; anything you can't change is skipped and listed.
+
 ### A custom field column is empty.
 
 Check that the field is on the work items' screens and that you can see it in Jira.
 
 ### Does my data leave Atlassian?
 
-No. Issue Table runs entirely on Atlassian and stores only the per-project display settings. See the [privacy policy](/issue-table/privacy/).
+No. Issue Table runs entirely on Atlassian and stores only display settings. See the [privacy policy](/issue-table/privacy/).
 
 ### Moving from Issue Matrix on Data Center?
 
 | Issue Matrix | Issue Table |
 |---|---|
 | Sub-task and link tables | Children and linked tables |
-| Column configuration | Columns in project settings |
-| Inline edit | Status, assignee, priority and summary |
+| Filter Matrix | Query tables, including saved filters |
+| Column configuration | Columns in project settings, or a site-wide default |
+| Inline edit | Status, assignee, priority, summary and most custom fields |
+| Bulk actions | Change status, assignee or priority; remove links |
+| Sums | Progress bar and totals for number and time columns |
 
 Issue Table doesn't cover:
 
-- Filter Matrix;
 - Locations;
 - hiding Jira's own panels.
 
