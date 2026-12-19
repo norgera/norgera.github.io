@@ -46,7 +46,7 @@ The table shows only the work items you're allowed to browse, up to 1,000 relate
 
 ### How do query tables work?
 
-A query table runs a JQL query as the person viewing the work item, and never lists the work item itself. Placeholders fill in values from the work item: `{key}`, `{project}`, `{parent}`, or any field with `{field:ID}`, for example `labels in {field:labels}`, or the main words of a field with `{words:ID}`, for example `text ~ {words:summary}`. If a field a query uses is empty on a work item, that table is empty there. **Check query** on the settings page tries the query on a real work item. Saved filters work too: `filter = 10001`.
+A query table runs a JQL query as the person viewing the work item, and never lists the work item itself. Placeholders fill in values from the work item: `{key}`, `{project}`, `{parent}`, or any field with `{field:ID}`, for example `labels in {field:labels}`, or the main words of a field with `{words:ID}`, for example `text ~ {words:summary}`. If a field a query uses is empty on a work item, or the query uses `{parent}` on work without a parent, that table is empty there. **Check query** on the settings page tries the query on a real work item. Saved filters work too: `filter = 10001`.
 
 ### How do I update several work items at once?
 
