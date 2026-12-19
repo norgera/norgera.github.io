@@ -72,6 +72,12 @@ Use a table's **Look** tab to rename column headers and set widths; to show stat
 
 Use **Group by** above a table to group its rows by status, priority, work type, a person, a list field, the relationship (in the linked work items table) or the parent. Each group shows its count and how much is done, and you can hide or show it. Your choice, and your Hide done setting, is remembered for you on every work item. Admins can set a default grouping, start groups collapsed, or hide the picker on the **Look** tab in the project's Issue Table settings. Work with several labels or people appears in each of their groups.
 
+To see a roll-up, such as progress per fix version or sprint, set **When rows are grouped, show** on the Look tab to a summary of the groups. The summary lists each group's work items, how many are done, a progress bar and the totals of number and time columns, either above the rows or on its own. It works on dashboard gadgets too, so a dashboard can show a release roll-up.
+
+### How do I reorder rows?
+
+In the project's Issue Table settings, set a table's **Default sort** to **Jira rank (drag to reorder)**. The table then follows the same order as Jira boards and backlogs, and people who can schedule work can drag rows to move them. The new order is saved in Jira, so boards and backlogs change too. Ranking needs Jira Software, and dragging is off while the table is grouped.
+
 ### Changing a status asks me for more fields.
 
 Some workflow steps need information, such as a Resolution when closing work. Issue Table shows the same fields Jira would ask for, plus an optional comment, and checks required ones before saving. If a step needs a field Issue Table can't fill in, it offers a link to finish in Jira. Which steps you see, and who may close work, is set by your Jira admin in the workflow.
