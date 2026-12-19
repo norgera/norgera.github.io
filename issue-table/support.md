@@ -58,7 +58,15 @@ Choose **Copy as CSV** next to the table's title, copy the text and paste it int
 
 ### Why is a due date red?
 
-It's past, and the work item isn't done. The totals line also counts overdue work items.
+It's past, and the work item isn't done. The totals line also counts overdue work items. This is the first highlight rule in every table, so you can recolour it, restyle it or remove it.
+
+### How do I colour rows or add tags?
+
+Open the project's Issue Table settings, then a table's **Highlights** tab. Add a rule from a starting point such as **Assigned to me**, **Unassigned**, **Due in the next 7 days** or **Not updated for 14 days**, or start from scratch. Each rule says when it applies (any field, even one that isn't a column) and how to show it: a coloured lozenge, background, text, bold, faded or struck-through text, on that column or the whole row, or a tag next to the key. Higher rules win; a table can have up to 10.
+
+### How do I change how a table looks?
+
+Use a table's **Look** tab to rename column headers and set widths; to show status as plain text, people without pictures, or dates as "In 3 days"; to cut long text to a few lines; to add a donut or bar chart; and to show or hide the count, Copy as CSV, View in search, quick add, the progress bar and totals. Under **General**, you can reorder tables, hide the filter bar, hide finished work when the panel opens, and choose semicolons or tabs for CSV. Dashboard gadgets have the same Look and Highlights tabs.
 
 ### A custom field column is empty.
 

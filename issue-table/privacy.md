@@ -44,7 +44,7 @@ This data is processed in the user's browser and in Atlassian's Forge runtime wh
   - the time of the last change.
 - **Where:** in Atlassian's Forge hosted storage, inside your Atlassian cloud environment. It is subject to Atlassian's data residency, encryption and retention controls.
 - **Access:** I have no access to it.
-- **Personal data:** none, unless an admin types it into a table title or a JQL query.
+- **Personal data:** none, unless an admin types it into a table title, a JQL query, a column header or a highlight rule.
 - **Dashboard gadgets:** a gadget's settings (title, JQL query, columns) are saved by Jira with the dashboard, not by the App.
 
 ## 5. Sharing
