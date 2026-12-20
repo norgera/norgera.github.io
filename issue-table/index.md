@@ -18,7 +18,7 @@ page_kind: landing
     <h2>Children, links and JQL in one panel</h2>
     <p>Child work items, every link type and up to five JQL tables, each sortable, filterable and paged. Progress bars, totals for points and time, overdue dates in red, and CSV copy.</p>
   </div>
-  <img src="{{ '/assets/images/issue-table/panel-overview.png' | relative_url }}" width="920" height="450" loading="lazy" alt="The Issue Table panel on a Jira work item, showing a table of child work items followed by Blocks and Is blocked by tables, each with key, type, summary, status, assignee and priority columns.">
+  <img src="{{ '/assets/images/issue-table/panel-overview.png' | relative_url }}" width="920" height="450" loading="lazy" alt="The Issue Table panel on a Jira epic: quick filters, a progress bar at 16% done split into done, in progress and to do, and six child work items with type icons, priorities, story points, assignees and statuses.">
 </section>
 
 <section class="ist-feature" markdown="0">
@@ -26,7 +26,7 @@ page_kind: landing
     <h2>Edit and bulk-update in place</h2>
     <p>Edit status, assignee, priority, summary and custom fields inline, add children by typing a summary, and update many rows at once. Every change uses your own Jira permissions.</p>
   </div>
-  <img src="{{ '/assets/images/issue-table/inline-status.png' | relative_url }}" width="920" height="450" loading="lazy" alt="A status cell in edit mode, offering the workflow transitions To Do, In Progress and Done.">
+  <img src="{{ '/assets/images/issue-table/inline-status.png' | relative_url }}" width="920" height="450" loading="lazy" alt="The status of BRW-11 open for editing, showing To Do in the box and the workflow transitions In Progress and Done below it.">
 </section>
 
 <section class="ist-feature" markdown="0">
@@ -34,7 +34,7 @@ page_kind: landing
     <h2>A site default, tuned per project</h2>
     <p>Jira admins set the default tables and columns for the site. Project admins override them, copy another project's setup, or give each work type its own tables.</p>
   </div>
-  <img src="{{ '/assets/images/issue-table/project-settings.png' | relative_url }}" width="920" height="450" loading="lazy" alt="The Issue Table project settings page, with options for rows per page, the child work items table title, its columns including two custom fields, and its default sort.">
+  <img src="{{ '/assets/images/issue-table/project-settings.png' | relative_url }}" width="920" height="450" loading="lazy" alt="The Issue Table project settings for the Child work items table: data options, table title, work types, the columns Work, Priority, Story Points, Assignee and Status, and Jira rank as the default sort.">
 </section>
 
 <ul class="ist-facts" markdown="0">
