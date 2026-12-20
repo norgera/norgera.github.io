@@ -12,7 +12,7 @@ page_kind: doc
 
 ## Reporting a vulnerability
 
-- **Where:** email [nathan.orgera@gmail.com](mailto:nathan.orgera@gmail.com?subject=Issue%20Table%20security%20report) with "Security" in the subject and the steps to reproduce.
+- **Where:** email [contact@norgera.dev](mailto:contact@norgera.dev?subject=Issue%20Table%20security%20report) with "Security" in the subject and the steps to reproduce.
 - **My response:**
   - I acknowledge reports within 2 business days;
   - I resolve them within the timeframes of Atlassian's [Security Bug Fix Policy](https://developer.atlassian.com/platform/marketplace/security-bugfix-policy/);

@@ -10,7 +10,7 @@ page_kind: doc
 
 ## Contact
 
-- **Email:** [nathan.orgera@gmail.com](mailto:nathan.orgera@gmail.com?subject=Issue%20Table%20support). I reply within 1 business day (Monday to Friday, Eastern Time).
+- **Email:** [contact@norgera.dev](mailto:contact@norgera.dev?subject=Issue%20Table%20support). I reply within 1 business day (Monday to Friday, Eastern Time).
 - **Security issues:** see the [security policy](/issue-table/security/).
 - **Supported versions:** I support the current version of Issue Table on the Atlassian Marketplace.
 

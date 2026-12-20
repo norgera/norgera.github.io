@@ -11,7 +11,7 @@ page_kind: doc
 <p class="ist-effective">Effective December 19, 2026</p>
 
 **Provider:** Nathan Orgera ("I", "me")<br>
-**Contact:** [nathan.orgera@gmail.com](mailto:nathan.orgera@gmail.com)
+**Contact:** [contact@norgera.dev](mailto:contact@norgera.dev)
 
 ## 1. What this policy covers
 
@@ -65,7 +65,7 @@ I do not sell, share or transfer data to any third party. Atlassian processes da
 
 ## 8. Your rights
 
-Through the App, I hold no personal data about you. For data in your Atlassian account, contact your site administrator or Atlassian. To see or delete anything you sent me for support, email [nathan.orgera@gmail.com](mailto:nathan.orgera@gmail.com).
+Through the App, I hold no personal data about you. For data in your Atlassian account, contact your site administrator or Atlassian. To see or delete anything you sent me for support, email [contact@norgera.dev](mailto:contact@norgera.dev).
 
 ## 9. Security
 
