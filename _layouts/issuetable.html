@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f8f9">
+    <meta name="theme-color" content="#ffffff">
     <meta name="color-scheme" content="light">
     <meta name="description" content="{{ page.description | escape }}">
     <title>{{ page.title }}</title>
@@ -12,13 +12,14 @@
     <link rel="stylesheet" href="{{ '/assets/css/issuetable.css' | relative_url }}">
   </head>
   <body class="ist ist--{{ page.page_kind | default: 'page' }}">
+    <a class="ist-skip" href="#main">Skip to content</a>
     <header class="ist-header">
       <div class="ist-container ist-header-inner">
         <a class="ist-brand" href="{{ '/issue-table/' | relative_url }}">
-          <img src="{{ '/assets/images/issue-table/logo-144.png' | relative_url }}" width="32" height="32" alt="">
-          <span>Issue Table</span>
+          <img src="{{ '/assets/images/issue-table/logo-144.png' | relative_url }}" width="28" height="28" alt="">
+          <span>Issue Table <span class="ist-brand-for">for Jira Cloud</span></span>
         </a>
-        <nav aria-label="Issue Table navigation">
+        <nav class="ist-nav" aria-label="Issue Table">
           <a href="{{ '/issue-table/support/' | relative_url }}"{% if page.url == '/issue-table/support/' %} aria-current="page"{% endif %}>Support</a>
           <a href="{{ '/issue-table/security/' | relative_url }}"{% if page.url == '/issue-table/security/' %} aria-current="page"{% endif %}>Security</a>
           <a href="{{ '/issue-table/privacy/' | relative_url }}"{% if page.url == '/issue-table/privacy/' %} aria-current="page"{% endif %}>Privacy</a>
@@ -26,14 +27,49 @@
       </div>
     </header>
 
-    <main class="ist-container">
+    {% if page.page_kind == 'doc' %}
+    <div class="ist-doc-head">
+      <div class="ist-container">
+        <p class="ist-crumbs"><a href="{{ '/issue-table/' | relative_url }}">Issue Table</a> <span aria-hidden="true">/</span> {{ page.title | remove_first: 'Issue Table ' }}</p>
+      </div>
+    </div>
+    <div class="ist-container ist-doc">
+      <main id="main" class="ist-doc-body">
+        {{ content }}
+      </main>
+      <aside class="ist-toc" aria-label="On this page" hidden>
+        <p class="ist-toc-title">On this page</p>
+        <ul></ul>
+      </aside>
+    </div>
+    <script>
+      (function () {
+        var toc = document.querySelector('.ist-toc');
+        var heads = document.querySelectorAll('.ist-doc-body h2[id], .ist-doc-body h3[id]');
+        if (!toc || heads.length < 6) return;
+        var list = toc.querySelector('ul');
+        heads.forEach(function (h) {
+          var li = document.createElement('li');
+          li.className = 'ist-toc-' + h.tagName.toLowerCase();
+          var a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.textContent;
+          li.appendChild(a);
+          list.appendChild(li);
+        });
+        toc.hidden = false;
+      })();
+    </script>
+    {% else %}
+    <main id="main">
       {{ content }}
     </main>
+    {% endif %}
 
     <footer class="ist-footer">
       <div class="ist-container ist-footer-inner">
-        <span>Issue Table for Jira Cloud, by Nathan Orgera</span>
-        <nav aria-label="Legal navigation">
+        <p>Issue Table for Jira Cloud, by Nathan Orgera · <a href="mailto:contact@norgera.dev">contact@norgera.dev</a></p>
+        <nav aria-label="Legal">
           <a href="{{ '/issue-table/support/' | relative_url }}">Support</a>
           <a href="{{ '/issue-table/privacy/' | relative_url }}">Privacy</a>
           <a href="{{ '/issue-table/security/' | relative_url }}">Security</a>

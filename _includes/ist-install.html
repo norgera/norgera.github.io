@@ -1,0 +1,8 @@
+{% comment %}
+  Install action. Until the listing is approved, set no marketplace_url in
+  issue-table/index.md: the button shows as unavailable with "Coming soon".
+  Once approved, set marketplace_url to the listing URL and it becomes a link.
+{% endcomment %}{% if include.url and include.url != '' %}<a class="ist-button ist-button--primary{% if include.inverse %} ist-button--inverse{% endif %}" href="{{ include.url }}">Get it from the Atlassian Marketplace</a>{% else %}<span class="ist-install-pending">
+  <span class="ist-button ist-button--primary{% if include.inverse %} ist-button--inverse{% endif %}" role="link" aria-disabled="true">Get it from the Atlassian Marketplace</span>
+  <span class="ist-install-note">Coming soon</span>
+</span>{% endif %}
